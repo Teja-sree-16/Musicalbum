@@ -1,0 +1,65 @@
+       body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg,red, blue, yellow);
+            color: white;          
+        }
+
+        h1 {
+            text-align: center;
+            padding: 30px;
+            background-color: rgba(0, 0, 0, 0.6);
+        }
+         p {
+            margin-top: 10px;
+            color: white;
+        }
+
+        .album-container {
+            display: flex;
+            align-items: center;
+            padding: 40px;
+            flex:20px;
+        }
+
+        .album-cover img {
+            width: 280px;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.6);
+        }
+
+        .album-details {
+            max-width: 400px;
+        }
+
+        .album-details h2 {
+            font-size: 2rem;
+            margin-bottom: 10px;
+            color:white;
+        }
+
+        .album-details h3 {
+            font-size: 1.2rem;
+          color: white;
+        }
+
+        .album-details p {
+            margin-bottom: 20px;
+           
+        }
+
+        .track-list {
+            list-style: none;
+        }
+
+        .track-list li {
+            padding: 8px 0;
+            border-bottom: 1px solid #444;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background-color: rgba(0, 0, 0, 0.6);
+            color: #aaaaaa;
+            font-size: 0.9rem;
+        }
